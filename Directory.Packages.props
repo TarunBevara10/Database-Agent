@@ -42,7 +42,7 @@
 
     <!-- Database packages -->
     <PackageVersion Include="Microsoft.Data.SqlClient" Version="6.0.2" />
-    <PackageVersion Include="Microsoft.Data.Sqlite.Core" Version="9.0.9" />
+    <PackageVersion Include="Microsoft.Data.Sqlite.Core" Version="9.0.10" />
     <PackageVersion Include="MySql.Data" Version="9.4.0" />
     <PackageVersion Include="Npgsql" Version="9.0.3" />
     <PackageVersion Include="Oracle.ManagedDataAccess.Core" Version="23.9.1" />
